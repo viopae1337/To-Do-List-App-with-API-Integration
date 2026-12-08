@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Шапка -->
+    <header class="header">
+      <div>
+        <h1>Привет 👋</h1>
+        <p id="todayDate" class="subtitle"></p>
+      </div>
+      <div class="progress-circle" id="progressCircle">
+        <span id="progressText">0%</span>
+      </div>
+    </header>
+
+    <!-- Статистика -->
+    <section class="stats">
+      <div class="stat-card">
+        <p class="stat-number" id="totalCount">0</p>
+        <p class="stat-label">Всего задач</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-number" id="activeCount">0</p>
+        <p class="stat-label">В работе</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-number" id="doneCount">0</p>
+        <p class="stat-label">Готово</p>
+      </div>
+    </section>
+
+    <!-- Форма добавления задачи -->
+    <form id="taskForm" class="task-form">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Новая задача..."
+        autocomplete="off"
+        required
+      >
+      <select id="prioritySelect">
+        <option value="low">Низкий приоритет</option>
+        <option value="medium" selected>Средний приоритет</option>
+        <option value="high">Высокий приоритет</option>
+      </select>
+      <button type="submit" class="btn btn-primary">+ Добавить</button>
+    </form>
+
+    <!-- Блок с API -->
+    <div class="api-box">
+      <div>
+        <p class="api-title">Нет идей, что добавить?</p>
+        <p class="api-subtitle">Получи случайную задачу из открытого API (dummyjson.com)</p>
+      </div>
+      <button id="randomTaskBtn" class="btn btn-outline">🎲 Задача из API</button>
+    </div>
+    <p id="apiStatus" class="api-status"></p>
+
+    <!-- Фильтры -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="active">Активные</button>
+      <button class="filter-btn" data-filter="completed">Выполненные</button>
+      <button id="clearCompletedBtn" class="btn-text">Очистить выполненные</button>
+    </div>
+
+    <!-- Список задач -->
+    <ul id="taskList" class="task-list"></ul>
+
+    <!-- Сообщение, если список пуст -->
+    <p id="emptyMessage" class="empty-message">Пока нет задач. Добавь первую! ✨</p>
+
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

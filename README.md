@@ -1,7 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36026245/README.md)
 # To-Do List App (with API Integration)
-# Presentation [Task_Management_To-Do_List_Presentation.pdf](https://github.com/user-attachments/files/36026742/Task_Management_To-Do_List_Presentation.pdf)
-#FIGMA https://www.figma.com/design/R421NZWwsCPxmzIismjZRJ/Untitled?node-id=0-1&t=GlbIbcfYUyW6LUXR-1
 
 Небольшое веб-приложение для управления задачами (to-do list), сделанное на
 чистом HTML, CSS и JavaScript (без фреймворков), по мотивам Figma-макета
